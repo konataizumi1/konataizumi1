@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.jpg" alt="Tomoko walking past a shop at sunset">
+  <img src="https://github.com/user-attachments/assets/1eb61d02-c6d9-48f5-a547-84c5d82f6479" alt="Tomoko walking past a shop at sunset">
 </p>
 
 <p align="center">
