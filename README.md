@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Android-30221D?style=flat-square&amp;logo=android&amp;logoColor=F4B46D" alt="Android">
   <img src="https://img.shields.io/badge/Python-30221D?style=flat-square&amp;logo=python&amp;logoColor=F4B46D" alt="Python">
   <img src="https://img.shields.io/badge/Reverse%20Engineering-30221D?style=flat-square&amp;logo=hackaday&amp;logoColor=F4B46D" alt="Reverse Engineering">
-  <img src="https://img.shields.io/badge/Cybersecurity-30221D?style=flat-square&amp;logo=owasp&amp;logoColor=F4B46D" alt="Cybersecurity">
+  <img src="https://img.shields.io/badge/Cybersecurity-30221D?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjRCNDZEIiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMTIgMi41YzIuNSAyIDUgMyA4IDMuNXY1YzAgNS0zIDguNS04IDEwLjVDNyAxOS41IDQgMTYgNCAxMVY2YzMtLjUgNS41LTEuNSA4LTMuNVoiLz48L3N2Zz4%3D" alt="Cybersecurity">
   <img src="https://img.shields.io/badge/FOSS-30221D?style=flat-square&amp;logo=opensourceinitiative&amp;logoColor=F4B46D" alt="FOSS">
 </p>
 
